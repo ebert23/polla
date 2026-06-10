@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://script.google.com/macros/s/AKfycbxIWD97IHGJAZ_sxpJBchuFJiJgZsGO5Tlf6CVHfXE804TdfaQXb-XFzmxdtb_ph7lzSw/exec"
+    }
+  ]
+}
